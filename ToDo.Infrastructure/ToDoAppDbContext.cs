@@ -1,0 +1,28 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+using Microsoft.EntityFrameworkCore;
+using Todo.Infrastructure.Persistence.Entities;
+using ToDo.Infrastructure.Persistance.Entity;
+
+namespace ToDo.Infrastructure
+{
+    public class ToDoAppDbContext:DbContext
+    {
+        public ToDoAppDbContext(DbContextOptions<ToDoAppDbContext> options):base(options)
+        {
+
+        }
+
+        public DbSet<User> Users { get; set; }
+        public DbSet<TodoList> TodoLists { get; set; }
+        public DbSet<TodoItem> TodoItems { get; set; } 
+        public DbSet<Tag> Tags { get; set; }
+        public DbSet<TodoItemTag> TodoItemTags { get; set; }
+        public DbSet<Comment> Comments { get; set; }
+        public DbSet<ActivityLog> ActivityLogs { get; set; }
+
+
+
+    }
+}

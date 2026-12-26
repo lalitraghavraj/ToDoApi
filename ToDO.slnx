@@ -1,1 +1,23 @@
-<Solution />
+<Solution>
+  <Folder Name="/Src/" />
+  <Folder Name="/Src/Application/" />
+  <Folder Name="/Src/Domain/" />
+  <Folder Name="/Src/Infrastructure/">
+    <Project Path="ToDo.Infrastructure/ToDo.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Src/Infrastructure/Persistance/" />
+  <Folder Name="/Src/Infrastructure/Persistance/Entity/">
+    <File Path="ToDo.Infrastructure/ActivityLog.cs" />
+    <File Path="ToDo.Infrastructure/BaseAuditableEntity.cs" />
+    <File Path="ToDo.Infrastructure/BaseEntity.cs" />
+    <File Path="ToDo.Infrastructure/Tag.cs" />
+    <File Path="ToDo.Infrastructure/ToDoAppDbContext.cs" />
+    <File Path="ToDo.Infrastructure/TodoItem.cs" />
+    <File Path="ToDo.Infrastructure/ToDoItemTag.cs" />
+    <File Path="ToDo.Infrastructure/ToDoList.cs" />
+    <File Path="ToDo.Infrastructure/Users.cs" />
+  </Folder>
+  <Folder Name="/Src/Presentation/">
+    <Project Path="ToDo.Api/ToDo.Api.csproj" />
+  </Folder>
+</Solution>
