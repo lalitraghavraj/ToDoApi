@@ -22,7 +22,17 @@ namespace ToDo.Infrastructure
         public DbSet<Comment> Comments { get; set; }
         public DbSet<ActivityLog> ActivityLogs { get; set; }
 
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            base.OnModelCreating(modelBuilder);
 
-
+            // Comments reach Users through two paths (directly, and via TodoItem -> TodoList -> User).
+            // SQL Server rejects multiple cascade paths, so this direct one must not cascade.
+            modelBuilder.Entity<Comment>()
+                .HasOne(c => c.User)
+                .WithMany()
+                .HasForeignKey(c => c.UserId)
+                .OnDelete(DeleteBehavior.NoAction);
+        }
     }
 }
