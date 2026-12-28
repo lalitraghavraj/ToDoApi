@@ -13,7 +13,7 @@
     <File Path="UserDomain.cs" />
   </Folder>
   <Folder Name="/Src/Domain/RepositoryInterface/">
-    <File Path="IGenericRepository.cs" />
+    <File Path="ToDo.Domain/IGenericRepository.cs" />
   </Folder>
   <Folder Name="/Src/Infrastructure/">
     <Project Path="ToDo.Infrastructure/ToDo.Infrastructure.csproj" />
@@ -30,7 +30,9 @@
     <File Path="ToDo.Infrastructure/ToDoList.cs" />
     <File Path="ToDo.Infrastructure/User.cs" />
   </Folder>
-  <Folder Name="/Src/Infrastructure/Repository/" />
+  <Folder Name="/Src/Infrastructure/Repository/">
+    <File Path="GenericRepository.cs" />
+  </Folder>
   <Folder Name="/Src/Presentation/">
     <Project Path="ToDo.Api/ToDo.Api.csproj" />
   </Folder>

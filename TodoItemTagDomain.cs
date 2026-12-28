@@ -1,5 +1,5 @@
 ﻿using System;
-namespace ToDo.Domain
+namespace ToDo.Domain.DomainEntity
 {
     public class TodoItemTagDomain
     {
