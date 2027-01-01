@@ -1,7 +1,8 @@
-﻿using System;
-namespace ToDo.Domain.DomainEntity
+﻿
+
+namespace ToDo.Infrastructure.Persistance.Entities
 {
-    public class TodoItemDomain
+    public class TodoItem : BaseAuditableEntity
     {
         public Guid TodoListId { get; set; }
         public TodoList TodoList { get; set; }
@@ -18,6 +19,7 @@ namespace ToDo.Domain.DomainEntity
 
         public bool IsDeleted { get; set; }
 
-
+        public ICollection<TodoItemTag> TodoItemTags { get; set; } // Navigation Properties
+        public ICollection<Comment> Comments { get; set; }
     }
 }

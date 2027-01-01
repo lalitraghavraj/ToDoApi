@@ -1,7 +1,9 @@
-﻿using System;
-namespace ToDo.Domain.DomainEntity
+﻿using ToDo.Infrastructure;
+
+
+namespace ToDo.Infrastructure.Persistance.Entities
 {
-    public class TodoItemTagDomain
+    public class TodoItemTag
     {
         public Guid Id { get; set; }
         public Guid TodoItemId { get; set; }

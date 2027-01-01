@@ -1,7 +1,7 @@
 ﻿using ToDo.Infrastructure;
-using ToDo.Infrastructure.Persistance.Entity;
 
-namespace Todo.Infrastructure.Persistence.Entities
+
+namespace ToDo.Infrastructure.Persistance.Entities
 {
     public class TodoList : BaseAuditableEntity
     {

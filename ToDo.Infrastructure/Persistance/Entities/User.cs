@@ -1,6 +1,9 @@
-﻿
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
 
-namespace Todo.Infrastructure.Persistence.Entities
+
+namespace ToDo.Infrastructure.Persistance.Entities
 {
     public class User : BaseAuditableEntity
     {

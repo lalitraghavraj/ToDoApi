@@ -1,7 +1,6 @@
-﻿using ToDo.Infrastructure;
-using ToDo.Infrastructure.Persistance.Entity;
+﻿using Todo.Infrastructure.Persistence.Entities;
 
-namespace Todo.Infrastructure.Persistence.Entities
+namespace ToDo.Infrastructure.Persistance.Entities
 {
     public class Comment : BaseAuditableEntity
     {

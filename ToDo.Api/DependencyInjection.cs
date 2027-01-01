@@ -1,5 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
-using ToDo.Infrastructure;
+using ToDo.Infrastructure.Persistance.Entity;
 
 namespace ToDo.Api
 {

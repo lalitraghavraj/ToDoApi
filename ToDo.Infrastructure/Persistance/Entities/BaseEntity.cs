@@ -1,4 +1,4 @@
-﻿namespace ToDo.Infrastructure.Persistance.Entity
+﻿namespace ToDo.Infrastructure.Persistance.Entities
 {
     public class BaseEntity
     {

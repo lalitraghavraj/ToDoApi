@@ -3,9 +3,9 @@ using System.Collections.Generic;
 using System.Text;
 using Microsoft.EntityFrameworkCore;
 using Todo.Infrastructure.Persistence.Entities;
-using ToDo.Infrastructure.Persistance.Entity;
 
-namespace ToDo.Infrastructure
+
+namespace ToDo.Infrastructure.Persistance.Entities
 {
     public class ToDoAppDbContext:DbContext
     {

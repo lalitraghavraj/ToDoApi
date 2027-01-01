@@ -1,5 +1,8 @@
 ﻿using System;
-namespace ToDo.Domain.DomainEntity
+using System.Collections.Generic;
+using System.Text;
+
+namespace ToDo.Domain.DomainEntities
 {
     public class TodoListDomain
     {

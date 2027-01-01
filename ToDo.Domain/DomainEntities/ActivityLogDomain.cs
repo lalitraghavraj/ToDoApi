@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace ToDo.Domain.DomainEntity
+namespace ToDo.Domain.DomainEntities
 {
     public class ActivityLogDomain
     {
