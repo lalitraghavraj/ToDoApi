@@ -11,7 +11,7 @@ namespace ToDo.Infrastructure.Mappers
     {
         public UserMappingExtension()
                 {
-                 CreateMap<User, UserDomain>();
+                 CreateMap<User, UserDomain>().ReverseMap();
                 }
     }
 }

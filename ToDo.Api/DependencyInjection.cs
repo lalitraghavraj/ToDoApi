@@ -1,4 +1,5 @@
 ﻿using Microsoft.EntityFrameworkCore;
+using ToDo.Infrastructure;
 using ToDo.Infrastructure.Persistance.Entities;
 
 
@@ -15,6 +16,8 @@ namespace ToDo.Api
                 option.UseSqlServer(connectionString);
 
                 });
+
+            service.AddAutoMapper(typeof(InfraassemblyMarker).Assembly);  ///need to check Reflection 
             return service;
         }
 
