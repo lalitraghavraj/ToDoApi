@@ -2,6 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
+
 namespace ToDo.Domain.DomainEntities
 {
     public class TodoListDomain
@@ -10,6 +11,6 @@ namespace ToDo.Domain.DomainEntities
         public string Description { get; set; }
 
         public Guid UserId { get; set; }
-        public User User { get; set; }
+        public UserDomain User { get; set; }
     }
 }

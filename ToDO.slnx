@@ -4,14 +4,8 @@
   <Folder Name="/Src/Domain/">
     <Project Path="ToDo.Domain/ToDo.Domain.csproj" Id="6903cddb-5229-4fc8-8d84-b84575146db0" />
   </Folder>
-  <Folder Name="/Src/Domain/RepositoryInterface/">
-    <File Path="ToDo.Domain/IGenericRepository.cs" />
-  </Folder>
   <Folder Name="/Src/Infrastructure/">
     <Project Path="ToDo.Infrastructure/ToDo.Infrastructure.csproj" />
-  </Folder>
-  <Folder Name="/Src/Infrastructure/Repository/">
-    <File Path="GenericRepository.cs" />
   </Folder>
   <Folder Name="/Src/Presentation/">
     <Project Path="ToDo.Api/ToDo.Api.csproj" />

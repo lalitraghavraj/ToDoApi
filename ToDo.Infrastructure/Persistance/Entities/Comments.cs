@@ -1,4 +1,4 @@
-﻿using Todo.Infrastructure.Persistence.Entities;
+﻿using ToDo.Infrastructure.Persistance.Entities;
 
 namespace ToDo.Infrastructure.Persistance.Entities
 {
